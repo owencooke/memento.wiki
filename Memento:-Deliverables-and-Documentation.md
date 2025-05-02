@@ -1,5 +1,3 @@
-# Memento: Deliverables and Documentation
-
 Specified, designed, and prototyped as part of ECE 493, the University of Alberta's Software Engineering Capstone Project, which included various software design documents such as UML diagrams, stakeholder analyses, and requirements specification.
 
 ### [Software Requirements Specification](https://github.com/owencooke/memento/blob/bce088479c8e62744c9a0f687ea0b512681119f7/docs/Software%20Requirements%20Specification.pdf)
