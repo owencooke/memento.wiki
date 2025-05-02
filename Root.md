@@ -8,6 +8,7 @@ Specified, designed, and prototyped as part of ECE 493, the University of Albert
 - #### [Work Breakdown Structure](https://github.com/owencooke/memento/wiki/Work-Breakdown-Structure)
 - #### [UML Use Case Diagram](https://github.com/owencooke/memento/wiki/UML-Use-Case-Diagram)
 - #### [Kanban Board / Sprint Tasks](https://github.com/users/owencooke/projects/2/views/1?filterQuery=)
+- #### [Figma Wireframes](https://www.figma.com/design/4tjsAEDfMMeB7RbX0mL1O2/Memento)
 
 ### Preliminary Design
 - #### [Entity Relationship Diagram](https://github.com/owencooke/memento/wiki/Entity-Relationship-Diagram)
